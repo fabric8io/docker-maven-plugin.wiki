@@ -1,0 +1,1 @@
+Welcome to the docker-maven-plugin wiki!
