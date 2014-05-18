@@ -1,9 +1,6 @@
 #### [[Home]]
-#### Goals
-
-* start
-* stop
-
+#### `docker:start`
+#### `docker:stop`
 #### Examples
 #### Use-Cases
 #### Motivation
