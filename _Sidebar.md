@@ -1,4 +1,4 @@
-#### Home
+#### [[Home]]
 #### Goals
 
 * start
