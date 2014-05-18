@@ -1,0 +1,1 @@
+FYI, docker-maven-plugin is one of [many](https://github.com/search?q=docker+maven+plugin). You have the choice. Created by and for [Jolokkia](http://www.jolokia.org)
